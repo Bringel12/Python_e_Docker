@@ -6,4 +6,4 @@ COPY . .
 
 RUN pip install flask 
 
-CMD ["python", "app/app.py"]
+CMD ["python", "add.py"]
